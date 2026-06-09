@@ -1,0 +1,25 @@
+problem :
+
+Your task is to use for loops to display only odd natural numbers from 1 to 99.
+
+
+Output :
+
+1
+3
+5
+.
+.
+.
+.
+.
+99  
+
+find input?
+
+solution:
+
+for i in $(seq 1 2 99)
+do
+  echo $i
+done
